@@ -1,2 +1,2 @@
 Welcome to the UnicamScacchi wiki!
-![bolt](bolt.png)
+![bolt](UnicamScacchi/bolt.png)
